@@ -1,0 +1,19 @@
+{
+  "records": [
+    {
+      "sku": "C",
+      "annual_units": 1,
+      "unit_cents": 5
+    },
+    {
+      "sku": "A",
+      "annual_units": 9,
+      "unit_cents": 10
+    },
+    {
+      "sku": "B",
+      "annual_units": 1,
+      "unit_cents": 5
+    }
+  ]
+}

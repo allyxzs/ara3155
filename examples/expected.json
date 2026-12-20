@@ -1,0 +1,17 @@
+[
+  {
+    "sku": "A",
+    "class": "A",
+    "annual_cents": 90
+  },
+  {
+    "sku": "B",
+    "class": "B",
+    "annual_cents": 5
+  },
+  {
+    "sku": "C",
+    "class": "C",
+    "annual_cents": 5
+  }
+]
